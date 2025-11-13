@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Examen Progra I/1.0.0": {
+        "runtime": {
+          "Examen Progra I.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Examen Progra I/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

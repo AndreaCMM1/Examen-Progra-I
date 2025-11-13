@@ -1,0 +1,28 @@
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.AssemblyInfoInputs.cache
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.AssemblyInfo.cs
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.csproj.CoreCompileInputs.cache
+c:\Users\piedras de klasse\Desktop\Examen Progra I\bin\Debug\net9.0\Examen Progra I.exe
+c:\Users\piedras de klasse\Desktop\Examen Progra I\bin\Debug\net9.0\Examen Progra I.deps.json
+c:\Users\piedras de klasse\Desktop\Examen Progra I\bin\Debug\net9.0\Examen Progra I.runtimeconfig.json
+c:\Users\piedras de klasse\Desktop\Examen Progra I\bin\Debug\net9.0\Examen Progra I.dll
+c:\Users\piedras de klasse\Desktop\Examen Progra I\bin\Debug\net9.0\Examen Progra I.pdb
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.dll
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\refint\Examen Progra I.dll
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.pdb
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\Examen Progra I.genruntimeconfig.cache
+c:\Users\piedras de klasse\Desktop\Examen Progra I\obj\Debug\net9.0\ref\Examen Progra I.dll
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\bin\Debug\net9.0\Examen Progra I.exe
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\bin\Debug\net9.0\Examen Progra I.deps.json
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\bin\Debug\net9.0\Examen Progra I.runtimeconfig.json
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\bin\Debug\net9.0\Examen Progra I.dll
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\bin\Debug\net9.0\Examen Progra I.pdb
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.AssemblyInfoInputs.cache
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.AssemblyInfo.cs
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.csproj.CoreCompileInputs.cache
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.dll
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\refint\Examen Progra I.dll
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.pdb
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\Examen Progra I.genruntimeconfig.cache
+c:\Users\Andrea Caballero\Downloads\Nueva carpeta comprimida (en zip)\Examen Progra I\obj\Debug\net9.0\ref\Examen Progra I.dll
